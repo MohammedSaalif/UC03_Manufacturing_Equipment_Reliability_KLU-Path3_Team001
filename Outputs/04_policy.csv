@@ -1,0 +1,2 @@
+risk_replicas,risk_span,horizon,cap,miss,alarm,inspection,test_fraction,seed,distance_cut,quantile,band_level,hours_level,bootstrap,selection_tolerance,blocked_deliveries,batch_repeats,threads,priority_reviews,team,batch,case,event,sentinel,window_short,window_long,patch_size,disagreement_quantile
+40,0.9,24,10,100,5,1,0.2,42,2.745181343336299,0.99,0.95,0.9,400,0.01,5545,3,4,508,001,KLU&Path3,UC03,Manthan Hackathon 2.0,999999,3,5,8,0.95

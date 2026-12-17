@@ -1,0 +1,8 @@
+Metric,Count,Notes
+Delivered raw objects,500000,Raw JSON array count
+Objects outside decision view,20430,"Invalid ID, timestamp, outcome, or all sensors missing"
+Collapsed duplicate deliveries,7731,"Repeated deliveries for same (equipment_id, observed_ts)"
+Eligible asset observations,471839,Reconciled decision universe
+Max inspection capacity (10%),47183,Strict 10% planner limit
+Quarantined prompt-injection notes,5441,Adversarial instructions blocked
+Conflicting / Uncertain observations,5441,Visibly flagged for planner review

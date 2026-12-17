@@ -1,0 +1,17 @@
+# OS & Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.demo-env/
+.venv/
+venv/
+
+# Raw 215 MB dataset (exceeds GitHub 100 MB limit; keep locally for full rerun/ZIP)
+data/UC03_Manufacturing_Unclean_500k.json
+
+# Heavy intermediate pipeline parquets (not required by Dashboard/app.py; keep locally for verify.py/ZIP)
+Outputs/train_features.parquet
+Outputs/test_features.parquet
+Outputs/03_scored.parquet
+Outputs/reconciled_eligible_observations.parquet
+Outputs/01_lineage.parquet
